@@ -1,0 +1,80 @@
+{
+  "username": "Arumuga-Raja-p",
+  "name": "RAJA",
+  "fullName": "Arumuga Raja P",
+  "role": "Full-stack developer building real estate and wellness apps",
+  "location": "Tirunelveli, India",
+  "photo": "profile/photo.png",
+  "about": [
+    { "message": "Building a real estate CRM with Next.js and Supabase", "date": "now" },
+    { "message": "Shipped a full-stack real estate listing platform", "date": "Nov 2026" },
+    { "message": "Joined StejasSYS, working on the Mahasya wellness platform", "date": "Oct 2025" },
+    { "message": "First internship: a task manager in React and Redux", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "shadcn/ui", "icon": "shadcnui" },
+    { "name": "Redux", "icon": "redux" },
+    { "name": "Sanity", "icon": "sanity" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "real-estate-platform",
+      "url": "https://github.com/Arumuga-Raja-p/real-estate-platform",
+      "description": "Property listing platform with search, image upload, inquiries and an owner dashboard.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Express", "Prisma"]
+    },
+    {
+      "name": "real-estate-santiy",
+      "url": "https://github.com/Arumuga-Raja-p/real-estate-santiy",
+      "description": "Sanity Studio with the content schemas and migrations for a real estate website.",
+      "language": "TypeScript",
+      "tags": ["Sanity", "CMS"]
+    },
+    {
+      "name": "Student_management_system",
+      "url": "https://github.com/Arumuga-Raja-p/Student_management_system",
+      "description": "Manage student details, attendance and marksheets, backed by a REST API.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "Express", "PostgreSQL"]
+    },
+    {
+      "name": "vinspire.com.sg",
+      "url": "https://www.vinspire.com.sg",
+      "description": "Responsive website for an interior design business, with content managed in Sanity.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Tailwind", "Live site"]
+    }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "globe", "url": "https://arumugaraja.vercel.app" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/Arumuga-Raja-p" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/arumuga-raja-p/" },
+    { "name": "Email", "icon": "mail", "url": "mailto:arumugarajaap@gmail.com" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "face": ["#5E0509", "#8A090E", "#B80F15", "#E1141A", "#EC5A54", "#F39C93", "#F8C9C2"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "face": ["#43090D", "#650D12", "#8C1116", "#B81319", "#E1141A", "#FF5A5E", "#FFA8A4"]
+    }
+  }
+}
