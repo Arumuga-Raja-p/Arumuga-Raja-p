@@ -3,7 +3,7 @@
   "name": "RAJA",
   "fullName": "Arumuga Raja P",
   "role": "Full-stack developer building real estate and wellness apps",
-  "location": "Tirunelveli, India",
+  "location": "Bengaluru, India",
   "photo": "profile/photo.png",
   "about": [
     { "message": "Building a real estate CRM with Next.js and Supabase", "date": "now" },
